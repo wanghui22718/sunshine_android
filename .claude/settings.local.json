@@ -8,7 +8,8 @@
       "Bash(curl -sL \"https://raw.githubusercontent.com/gradle/gradle/v8.6.0/gradle/wrapper/gradle-wrapper.jar\" -o gradle/wrapper/gradle-wrapper.jar)",
       "Bash(chmod +x /work/sunshine_a/gradlew ./gradlew --version)",
       "Bash(./gradlew assembleDebug 2>&1)",
-      "Bash(sort ls:*)"
+      "Bash(sort ls:*)",
+      "Bash(git add:*)"
     ]
   }
 }
