@@ -1,0 +1,3 @@
+/work/sunshine_a/app/.cxx/Debug/1l6t5c1q/x86_64/CMakeFiles/androidshine.dir
+/work/sunshine_a/app/.cxx/Debug/1l6t5c1q/x86_64/CMakeFiles/edit_cache.dir
+/work/sunshine_a/app/.cxx/Debug/1l6t5c1q/x86_64/CMakeFiles/rebuild_cache.dir

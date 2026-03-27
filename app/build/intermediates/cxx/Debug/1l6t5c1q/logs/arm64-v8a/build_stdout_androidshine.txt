@@ -1,0 +1,2 @@
+ninja: Entering directory `/work/sunshine_a/app/.cxx/Debug/1l6t5c1q/arm64-v8a'
+ninja: no work to do.

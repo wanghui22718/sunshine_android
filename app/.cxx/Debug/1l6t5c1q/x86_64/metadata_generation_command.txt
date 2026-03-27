@@ -1,0 +1,20 @@
+                        -H/work/sunshine_a/app/src/main/cpp
+-DCMAKE_SYSTEM_NAME=Android
+-DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+-DCMAKE_SYSTEM_VERSION=35
+-DANDROID_PLATFORM=android-35
+-DANDROID_ABI=x86_64
+-DCMAKE_ANDROID_ARCH_ABI=x86_64
+-DANDROID_NDK=/opt/android-sdk/ndk/28.0.13004108
+-DCMAKE_ANDROID_NDK=/opt/android-sdk/ndk/28.0.13004108
+-DCMAKE_TOOLCHAIN_FILE=/opt/android-sdk/ndk/28.0.13004108/build/cmake/android.toolchain.cmake
+-DCMAKE_MAKE_PROGRAM=/bin/ninja
+-DCMAKE_CXX_FLAGS=-std=c++17
+-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=/work/sunshine_a/app/build/intermediates/cxx/Debug/1l6t5c1q/obj/x86_64
+-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=/work/sunshine_a/app/build/intermediates/cxx/Debug/1l6t5c1q/obj/x86_64
+-DCMAKE_BUILD_TYPE=Debug
+-B/work/sunshine_a/app/.cxx/Debug/1l6t5c1q/x86_64
+-GNinja
+-DANDROID_STL=c++_shared
+                        Build command args: []
+                        Version: 2

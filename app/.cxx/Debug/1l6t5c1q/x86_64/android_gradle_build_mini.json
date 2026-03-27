@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "/work/sunshine_a/app/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/bin/ninja",
+      "-C",
+      "/work/sunshine_a/app/.cxx/Debug/1l6t5c1q/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/bin/ninja",
+    "-C",
+    "/work/sunshine_a/app/.cxx/Debug/1l6t5c1q/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "androidshine::@6890427a1f51a3e7e1df": {
+      "artifactName": "androidshine",
+      "abi": "x86_64",
+      "output": "/work/sunshine_a/app/build/intermediates/cxx/Debug/1l6t5c1q/obj/x86_64/libandroidshine.so",
+      "runtimeFiles": []
+    }
+  }
+}

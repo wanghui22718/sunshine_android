@@ -1,0 +1,7 @@
+# ninja log v5
+0	34	1774519047033053654	CMakeFiles/androidshine.dir/crypto_utils.cpp.o	e6990ccd55d74732
+0	48	1774519047047054610	CMakeFiles/androidshine.dir/opus_encoder.cpp.o	efcaf5576504c13f
+0	56	1774519074303915460	CMakeFiles/androidshine.dir/uinput_helper.cpp.o	93d5b705d0e3b2f3
+56	72	1774519074319916552	/work/sunshine_a/app/build/intermediates/cxx/Debug/1l6t5c1q/obj/arm64-v8a/libandroidshine.so	1d64c76d3aac8709
+1	71	1774583565835555060	CMakeFiles/androidshine.dir/uinput_helper.cpp.o	93d5b705d0e3b2f3
+71	87	1774583565852556224	/work/sunshine_a/app/build/intermediates/cxx/Debug/1l6t5c1q/obj/arm64-v8a/libandroidshine.so	1d64c76d3aac8709

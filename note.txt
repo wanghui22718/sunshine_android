@@ -1,0 +1,10 @@
+build a android app work like sunshine host  stream screen to moonlight client, function include  
+
+screen capture
+hardware encode 
+audio capture
+input injection
+
+all rooted devices, android 15
+stream phone (better soc) game to client pad (bigger screen), control on client with usb game controller
+

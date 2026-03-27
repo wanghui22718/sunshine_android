@@ -1,0 +1,4 @@
+/bin/ninja \
+  -C \
+  /work/sunshine_a/app/.cxx/Debug/1l6t5c1q/x86_64 \
+  androidshine

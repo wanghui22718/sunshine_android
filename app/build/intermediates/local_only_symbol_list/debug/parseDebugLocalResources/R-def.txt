@@ -1,0 +1,27 @@
+R_DEF: Internal format may change without notice
+local
+array audio_bitrate_options
+array audio_codec_options
+array bitrate_options
+array codec_options
+array fps_options
+array resolutions
+drawable ic_launcher
+id btnSaveSettings
+id btnSettings
+id btnStart
+id btnStop
+id etPort
+id spinnerAudioBitrate
+id spinnerAudioCodec
+id spinnerBitrate
+id spinnerCodec
+id spinnerFps
+id spinnerResolution
+id switchScreenOff
+id tvStatus
+id tvTitle
+layout activity_main
+layout activity_settings
+string app_name
+style Theme.AndroidSunshine

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(echo 'no gradle' echo ANDROID_HOME=$ANDROID_HOME echo ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT ls /opt/)",
+      "Bash(head -5 find /root/.gradle -maxdepth 4 -name *.jar)",
+      "Bash(apt-get list:*)",
+      "Bash(true ls:*)",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/gradle/gradle/v8.6.0/gradle/wrapper/gradle-wrapper.jar\" -o gradle/wrapper/gradle-wrapper.jar)",
+      "Bash(chmod +x /work/sunshine_a/gradlew ./gradlew --version)",
+      "Bash(./gradlew assembleDebug 2>&1)",
+      "Bash(sort ls:*)"
+    ]
+  }
+}
